@@ -4,6 +4,7 @@ const Email = document.getElementById("Email");
 const CEmail = document.getElementById("CEmail");
 const Pass = document.getElementById("Pass");
 const CPass = document.getElementById("CPass");
+const Mobile = document.getElementById("Mobile");
 
 let RegName = /^[A-Za-z]+$/;
 FName.addEventListener("input", function () {
@@ -58,6 +59,15 @@ CPass.addEventListener("input", function () {
             document.getElementById("SCPass").innerHTML = "";
     } else {
         document.getElementById("SCPass").innerHTML = "";
+    }
+})
+
+const RegMo=/07[789]\d{7}/;
+Mobile.addEventListener("input", function () {
+    if (!RegMo.test(Mobile.value) && Mobile.value) {
+        document.getElementById("SMobile").innerHTML = "Invali Mobile Number";
+    } else {
+        document.getElementById("SMobile").innerHTML = "";
     }
 })
 
